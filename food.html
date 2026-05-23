@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Details | BiteHub</title>
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html"><span class="logo-mark">B</span><span>BiteHub</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-menu">
+        <form class="search-bar" role="search">
+          <input type="search" placeholder="Search kacchi, tehari or restaurants" aria-label="Search food">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-actions">
+          <a href="cart.html" class="cart-link">Cart <span class="cart-count">0</span></a>
+          <a href="login.html" class="ghost-link">Login</a>
+          <a href="register.html" class="primary-link">Register</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="section">
+      <div class="container detail-layout" id="food-detail">
+        <div class="skeleton detail-image-skeleton"></div>
+        <div class="detail-panel">
+          <p class="eyebrow">Loading</p>
+          <h1>Preparing details...</h1>
+          <p>Please wait a moment.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark">B</span><span>BiteHub</span></a>
+        <p>Minimal food ordering for everyday cravings.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" aria-live="polite"></div>
+  <script src="js/env.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | BiteHub</title>
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html"><span class="logo-mark">B</span><span>BiteHub</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-menu">
+        <form class="search-bar" role="search">
+          <input type="search" placeholder="Search kacchi, tehari or restaurants" aria-label="Search food">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-actions">
+          <a href="cart.html" class="cart-link">Cart <span class="cart-count">0</span></a>
+          <a href="login.html" class="ghost-link">Login</a>
+          <a href="register.html" class="primary-link">Register</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="section">
+      <div class="container">
+        <div class="page-title">
+          <p class="eyebrow">Your order</p>
+          <h1>Cart</h1>
+        </div>
+
+        <div class="cart-layout">
+          <div class="cart-list" id="cart-items"></div>
+
+          <aside class="summary-card">
+            <h2>Order summary</h2>
+            <div class="summary-line">
+              <span>Subtotal</span>
+              <strong id="cart-subtotal"><span class="currency-symbol">৳</span>0.00</strong>
+            </div>
+            <div class="summary-line">
+              <span>Delivery</span>
+              <strong id="delivery-fee"><span class="currency-symbol">৳</span>60.00</strong>
+            </div>
+            <div class="summary-line total">
+              <span>Total</span>
+              <strong id="cart-total"><span class="currency-symbol">৳</span>0.00</strong>
+            </div>
+            <a class="button button-primary full-width checkout-button" href="checkout.html">Proceed to Checkout</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark">B</span><span>BiteHub</span></a>
+        <p>Minimal food ordering for everyday cravings.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" aria-live="polite"></div>
+  <script src="js/env.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

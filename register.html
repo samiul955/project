@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | BiteHub</title>
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html"><span class="logo-mark">B</span><span>BiteHub</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-menu">
+        <form class="search-bar" role="search">
+          <input type="search" placeholder="Search kacchi, tehari or restaurants" aria-label="Search food">
+          <button type="submit">Search</button>
+        </form>
+        <div class="nav-actions">
+          <a href="cart.html" class="cart-link">Cart <span class="cart-count">0</span></a>
+          <a href="login.html" class="ghost-link">Login</a>
+          <a href="register.html" class="primary-link">Register</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-main auth-register">
+    <section class="auth-card">
+      <p class="eyebrow">Start ordering</p>
+      <h1>Create account</h1>
+      <form id="register-form" novalidate>
+        <label>
+          Full name
+          <input type="text" name="name" placeholder="Your name" required>
+          <span class="field-error"></span>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+          <span class="field-error"></span>
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="At least 6 characters" required minlength="6">
+          <span class="field-error"></span>
+        </label>
+        <button class="button button-primary full-width" type="submit">Register</button>
+        <p class="success-message" role="status"></p>
+      </form>
+      <p class="auth-note">Already have an account? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+
+  <div class="toast" aria-live="polite"></div>
+  <script src="js/env.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
